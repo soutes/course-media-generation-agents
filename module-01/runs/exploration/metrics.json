@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    3.2676,
+    3.3532,
+    3.2703
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "Minimalist 3D product render on a smooth matte cool light-grey background, a sleek charcoal-black stylized airplane flying through a vibrant glowing orange magnifying glass ring, soft clean shadows, studio lighting, modern tech brand aesthetic, no text, no logos",
+    "seed": 7,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 230730,
+      "sha256": "ca501a12967ea80d633953aefbeed08d52f4317a7b3fd7428d444d998a4e03b2"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 230730,
+      "sha256": "ca501a12967ea80d633953aefbeed08d52f4317a7b3fd7428d444d998a4e03b2"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 230730,
+      "sha256": "ca501a12967ea80d633953aefbeed08d52f4317a7b3fd7428d444d998a4e03b2"
+    }
+  ],
+  "status": "completed"
+}

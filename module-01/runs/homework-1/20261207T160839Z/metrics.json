@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": 41.83,
+  "load_s": null,
+  "latency_s": [
+    7.1291,
+    3.5518,
+    3.6925,
+    3.5329,
+    3.6094,
+    3.3763,
+    3.6571,
+    3.2756,
+    3.5642,
+    3.358
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompts": [
+      "Minimalist 3D render on light-grey background, charcoal stylized airplane flying through a glowing orange magnifying glass, clean studio lighting, no text",
+      "Editorial lifestyle photo of a tired traveler late at night at a home desk with an open laptop and warm orange lamp glow, realistic, no text",
+      "Minimalist photo of a charcoal carry-on suitcase with a bright orange luggage tag and smartphone on a sunlit cafe table, no text",
+      "View from an airplane window overlooking a turquoise Brazilian coastline at golden sunset with warm orange clouds, no text",
+      "Minimalist 3D illustration of a sleek charcoal airplane above a glowing orange dotted flight route on a clean map, studio light, no text",
+      "Clean 3D icon composition of a warm orange notification bell beside a compact dark suitcase on a light-grey background, no text",
+      "Minimalist editorial photo of a passport, boarding pass folder and orange sunglasses on a neat light-wood desk, soft morning light, no text",
+      "Modern 3D illustration of a calendar grid with highlighted yellow and orange travel dates floating beside a miniature airplane, no text",
+      "Aerial editorial photo of golden sand dunes and blue ocean lagoons in northeastern Brazil under warm afternoon sunlight, no text",
+      "Minimalist 3D render of a cozy workspace with a laptop screen glowing softly and a small orange paper airplane taking off, no text"
+    ],
+    "seed_start": 7,
+    "size": "512x512",
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "hw-asset-00.png",
+      "bytes": 196497,
+      "sha256": "a4357954e8a140c53200e289a838f27d8ead2e78662f50ac40193809dcc2acbe"
+    },
+    {
+      "file": "hw-asset-01.png",
+      "bytes": 305033,
+      "sha256": "a32407c1b3dd4f83ffbdf36f99fb9d23c69a5d6f3df190f780dc2844f52cfdcf"
+    },
+    {
+      "file": "hw-asset-02.png",
+      "bytes": 414547,
+      "sha256": "477035e552ab00d39de2bf97f44005ea45833c7f106494eb46c6b7644c5b7cba"
+    },
+    {
+      "file": "hw-asset-03.png",
+      "bytes": 385935,
+      "sha256": "45c85fa697d6875e89902404fb528858ff611475bf3ae48f4f8a29fd2b032974"
+    },
+    {
+      "file": "hw-asset-04.png",
+      "bytes": 349648,
+      "sha256": "da055fb871380529413ea32a99a4b60e014eca7cfc7bfa9b27d2597e3657b4d4"
+    },
+    {
+      "file": "hw-asset-05.png",
+      "bytes": 176025,
+      "sha256": "a5082e358e126b8eb192c11bd8f11cafaef8eb0b6f2d9201dad6a0c32d71968e"
+    },
+    {
+      "file": "hw-asset-06.png",
+      "bytes": 332769,
+      "sha256": "5a4a72ca86545d5cdb20d4ea98d21b76546b9ae49bea42e282300222645e7120"
+    },
+    {
+      "file": "hw-asset-07.png",
+      "bytes": 251084,
+      "sha256": "5bf3392ef7f951a98c8ac88b9007c2a0859a77eba33ac6cd064345b76c7ef12d"
+    },
+    {
+      "file": "hw-asset-08.png",
+      "bytes": 446962,
+      "sha256": "c1c83c0569b782bf45d2e18b311bccbd18f96ede735e061b0864a4f5b6472b5c"
+    },
+    {
+      "file": "hw-asset-09.png",
+      "bytes": 247972,
+      "sha256": "83438284366755544b88133f48d6d83ef23de7af3dcaffec5fd90da9c66dc348"
+    }
+  ],
+  "status": "completed"
+}
